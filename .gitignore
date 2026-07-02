@@ -1,3 +1,6 @@
 # Python files
 __pycache__/
 .DS_Store
+
+# C++ build output
+Design-Patterns/Code/build/
